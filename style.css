@@ -1,0 +1,103 @@
+/* global reset : har browser ki default extra spacing hatane ke liye */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI' , Tahoma , Geneva , Verdana, sans-serif;
+}
+
+/* body: poore page ko dark background dena aur  card ko center me lana*/
+body {
+    background-color: #4334e951; 
+    color: #f8fafc;
+    display: flex;
+    justify-content: center; /*horixontal center */
+    align-items: center; /*vertically center */
+    min-height: 100vh; /* poori screen height */
+}
+
+/* quiz card : main container ko clean card look dena */
+.quiz-card{
+    background-color: #246735;
+    padding: 24px;
+    border-radius: 50px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+#question {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* options container: buttons ko vertically stack krna */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* buttons ke beech ka gap */
+    margin-bottom: 20px;
+}
+
+/* buttons : modern clickable styling */
+.btn {
+    background-color: #0b0b0b;
+    color: #f8fafc;
+    border: 1px solid #475569;
+    padding : 12px 16px;
+    border-radius: 8px;
+    cursor : pointer;
+    font-size: 0.95rem;
+    text-align: left;
+    transition: all 0.2s ease;
+}
+
+/*hover effect: mouse le jaane pe color change */
+.btn:hover {
+    background-color: #cb10a5;
+    border-color: #090909;
+}
+
+/* footer layout */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #334155;
+    padding-top: 16px;
+}
+
+#score {
+    font-weight: 600;
+    color: #0ef534;
+}
+
+#next-btn {
+    background-color: #38bdf8; /* light blue accent */
+    color: #0f172a;
+    font-weight: 600;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: backgroud-color 0.2s ease;
+}
+
+#next-btn:hover {
+    background-color: #f2ea0b;
+}
+
+/*correct click par green */
+.correct {
+    background-color: #16a34a !important;
+    border-color: #22c55e !important;
+    color: #ffffff !important;
+}
+
+/*galat click par red */
+.wrong {
+    background-color: #dc2626 !important;
+    border-color: #ef4444 !important;
+    color: #ffffff !important;
+}
